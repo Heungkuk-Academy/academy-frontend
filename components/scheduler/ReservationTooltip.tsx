@@ -64,19 +64,19 @@ export default function ReservationTooltip({
           </div>
           <div className={styles.info}>
             <span className={styles.key}>인원</span>
-            <span>{res.people}명</span>
+            <span className={styles.nowrap}>{res.people}명</span>
             {res.purpose && (
               <>
                 <span className={styles.sep}>·</span>
-                <span>{res.purpose}</span>
+                <span className={styles.wrap}>{res.purpose}</span>
               </>
             )}
           </div>
           <div className={styles.info}>
             <span className={styles.key}>담당</span>
-            <span>{res.customer}</span>
+            <span className={styles.wrap}>{res.customer}</span>
             <span className={styles.sep}>·</span>
-            <span>{res.customerPhone}</span>
+            <span className={styles.nowrap}>{res.customerPhone}</span>
           </div>
           <div className={styles.tags}>
             <span
