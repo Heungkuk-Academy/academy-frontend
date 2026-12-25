@@ -1,11 +1,12 @@
 import { SurveyAnswers } from '@/types/survey';
 
+// 높을수록 좋음. 0(식당 이용 안함)은 표시하지 않는다
 export const SATISFACTION_LABELS: Record<number, { text: string; bad: boolean }> = {
-  1: { text: '매우 만족', bad: false },
-  2: { text: '만족', bad: false },
+  1: { text: '매우 불만족', bad: true },
+  2: { text: '불만족', bad: true },
   3: { text: '보통', bad: false },
-  4: { text: '불만족', bad: true },
-  5: { text: '매우 불만족', bad: true },
+  4: { text: '만족', bad: false },
+  5: { text: '매우 만족', bad: false },
 };
 
 export const SATISFACTION_ITEMS: {
