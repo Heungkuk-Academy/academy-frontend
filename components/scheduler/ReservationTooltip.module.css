@@ -46,7 +46,7 @@
 
 .info {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   gap: 4px;
   color: #c4c8d4;
   margin-bottom: 3px;
@@ -61,6 +61,17 @@
 
 .sep {
   color: #4a5068;
+}
+
+/* 인원·연락처는 옆 내용이 길어도 줄바꿈하지 않는다 */
+.nowrap {
+  white-space: nowrap;
+}
+
+/* 길면 이쪽이 줄바꿈된다 */
+.wrap {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .tags {
